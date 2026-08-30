@@ -417,7 +417,7 @@ export default function BleChainVisualizer() {
           <Radio size={18} color={C.accent} />
           <div>
             <div className="text-sm font-semibold tracking-wide" style={{ letterSpacing: "0.04em" }}>
-              BLE CHAIN RELAY — TIMING SIMULATOR
+              XTINT BLE CHAIN RELAY — TIMING SIMULATOR
             </div>
             <div className="text-xs" style={{ color: C.textDim }}>
               {numNodes} nodes · {((numNodes - 1) * nodeSpacing).toLocaleString()} m span
